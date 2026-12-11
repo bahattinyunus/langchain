@@ -73,6 +73,14 @@ To improve your LLM application development, pair LangChain with:
 - [Contributing Guide](https://docs.langchain.com/oss/python/contributing/overview) – Learn how to contribute to LangChain projects and find good first issues.
 - [Code of Conduct](https://github.com/langchain-ai/langchain/blob/master/.github/CODE_OF_CONDUCT.md) – Our community guidelines and standards for participation.
 
+<!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
-  <sub>Design by <strong>Arat Dynamics</strong></sub>
+  <a href="https://github.com/ARAT-DYNAMICS">
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-AI%20%26%20MACHINE%20LEARNING-7C3AED?style=for-the-badge" alt="AI & Machine Learning" />
+  </a>
 </p>
+
+<p align="center">
+  <sub>Designed &amp; engineered by <strong><a href="https://github.com/ARAT-DYNAMICS">Arat Dynamics</a></strong> · Bahattin Yunus ÇETİN</sub>
+</p>
+<!-- /ARAT-DYNAMICS-BRAND -->
